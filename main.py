@@ -1,4 +1,8 @@
-"""Emergency cheese dispatch: the driveway cat incident, reported by the dog."""
+"""Emergency cheese dispatch: the driveway cat incident, reported by the dog.
+
+Revision note: 47 barks against one blink — the rent joke sets up the
+cheese request as the final clause.
+"""
 
 import os
 
